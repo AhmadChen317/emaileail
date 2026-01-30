@@ -1,0 +1,7 @@
+{
+  "name": "email-tool",
+  "type": "module",
+  "dependencies": {
+    "nodemailer": "^6.9.8"
+  }
+}
